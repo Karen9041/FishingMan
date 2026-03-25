@@ -3,5 +3,8 @@ using UnityEngine;
 [CreateAssetMenu(fileName = "FishData", menuName = "Scriptable Objects/FishData")]
 public class FishData : ScriptableObject
 {
-    
+    public int fishID;
+    public string fishName;
+    public int scoreValue;
+    public GameObject fishPrefab;
 }
